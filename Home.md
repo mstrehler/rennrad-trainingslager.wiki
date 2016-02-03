@@ -1,2 +1,2 @@
 
-* [[Anbieter Trainingslager]] 
+* [[Anbieter Rennrad Trainingslager]] 
